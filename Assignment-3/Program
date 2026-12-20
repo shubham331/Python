@@ -1,0 +1,110 @@
+# Question - 1
+# A user defined function is a set of relevant data that is kept inside a block created by the user so that it can be reused.
+# It makes a code modular and easy to read.
+
+
+def multiplication(num1, num2):
+    result = num1 * num2
+    return result
+
+def main():
+    num1 = int(input("Enter First Number : "))
+    num2 = int(input("Enter Second Number : "))
+    ans = multiplication(num1, num2)
+    print("Multiplication is : ", ans)
+
+if __name__ == "__main__":
+    main()
+
+
+# Question - 2
+# What is the Difference between : function with parameter and function without parameter
+# function with parameter : A function which accepts any inputs from another function, which can be used inside that function to perform any operations.
+
+def Addition(num1, num2):
+    print("Number 1 : ",num1, " Number 2 : ", num2)
+
+# In this example function Addition accepts 2 number num1 and num2 which are nothing but the parameters.
+
+# function without parameters : A function that doesn't receive any inputs from other function is called as function without parameters.
+
+def main():
+    print("Inside Main")
+
+
+# Question - 3
+# Predict the output.
+
+def fun():
+    x = 10
+    print(10)  #prints 10
+
+fun()
+# print(x)  #throws name error - x is not defined.
+
+
+# Question - 4
+# Write a function which does not return anything, just prints.
+# The Default return value of the below function is none
+def Display():
+    print("Inside Display")
+
+value = Display()
+print(value)  #returns none
+
+
+# Question - 5
+# Difference between return and print()
+
+# print() funtion is used to print output on to then standard output device i.e console.
+# where as the return is use to return a values from a child function to parent function. By default it returns none.
+
+
+# Question - 6
+
+from sys import getsizeof
+
+def display(num):
+    print("Type of a number is : ",type(num)) 
+    print("Memory Address of the number is : ",id(num))
+    print("Size of Num in bytes : ",getsizeof(num))
+
+
+def main2():
+    num = int(input("Enter the number"))
+    display(num)
+
+if __name__ == "__main__":
+    main2()
+
+
+# Question - 7
+# Predict the output
+
+x = 5
+print(type(x)) #prints <class 'int'> Integer
+a = 5.5
+print(type(a)) #prints <class 'float'>
+a = "Python"
+print(type(a)) #prints <class 'str'> string, the same variable name get override with the string value.
+
+
+# Question - 8
+
+x = 100
+
+# Python is dynamically typed language, so it does supports the data type but as a programmer we don't need to explicitly tell what is the data type of the variable.
+# Python assigns a data type based on the data stored in the variable at run time.
+
+#Question - 9
+
+x = 10
+x = "Ten"
+
+# Yes, the variables value can be overidden in python, as it is not dynamically typed. A value assigned to variable can be updated later.
+
+# Question - 10
+
+# Python is dynamically typed language, so we don't need to explicitly tell what we are storing it in the variable.
+# So suppose the memory for the integer variable is reached, Python manages memory allocation internally.
+# Python's memory management handles the necessary allocation and deallocation.
