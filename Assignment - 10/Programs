@@ -1,0 +1,96 @@
+# Question - 1 : Write a program that accepts one number and prints multiplication table of that number
+
+def MulTable(no):
+    table = list()
+    for i in range(1,11,1):
+        result = 0
+        result = i * no
+        table.append(result)
+
+    return table
+
+def main():
+    no = int(input("Enter the Number whose table needs to be printed : "))
+    result = MulTable(no)
+    print("Table for ", no , "is : ", result)
+
+if __name__ == "__main__":
+    main()
+
+
+
+
+# Question - 2 : Write a program which accepts a number and print sum of first N natural numbers
+
+def Summation(no):
+    result = 0
+    for i in range(1,no+1,1):
+        result = result + i
+    return result
+
+def main2():
+    no = int(input("Enter the Number : "))
+    ans = Summation(no)
+    print("Sum of natural numbers is : ", ans)
+
+
+if __name__ == "__main__":
+    main2()
+
+
+# Question - 3 : Write a program which accepts a number and prints it's factorial
+
+def factorialNumber(no):
+    result = 1
+    for i in range(1, no + 1, 1):
+        result = result * i
+    return result
+
+
+def main3():
+    no = int(input("Enter the Number whose factorial needs to be calculated : "))
+    ans = factorialNumber(no)
+    print("Factorial of a Number is : ",ans)
+
+
+if __name__ == "__main__":
+    main3()
+
+
+# Question - 4 : Write a program that accepts number and prints all even number till that number
+
+def EvenNum(no):
+    res = list()
+    for i in range(1, no+1, 1):
+        if(i % 2 == 0):
+            res.append(i)
+    return res
+
+
+def main4():
+    no = int(input("Enter the Number : "))
+    ans = EvenNum(no)
+    print("Number are : ", ans)
+
+if __name__ == "__main__":
+    main4()
+
+
+# Question - 5 : Write a program that accepts number and prints all Odd number till that number
+
+
+def OddNum(no):
+    res = list()
+    for i in range(1, no+1, 1):
+        if(i % 2 != 0):
+            res.append(i)
+    return res
+
+
+def main5():
+    no = int(input("Enter the Number : "))
+    ans = OddNum(no)
+    print("Number are : ", ans)
+
+if __name__ == "__main__":
+    main5()
