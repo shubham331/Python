@@ -1,0 +1,68 @@
+# Question -1
+
+def Display():
+    print("Jay Ganesh...")
+
+def main():
+    print("Inside Main : ")
+    Display()
+    
+
+if __name__ == "__main__":
+    main()
+
+
+# Question - 2
+
+def ChkGreater(no1, no2):
+    result = 0
+    if (no1 > no2):
+        result = no1
+    else:
+        result = no2
+       
+    return result
+
+ans = ChkGreater(30,20)
+print("Greater number is : ",ans)
+
+
+# Question - 3
+
+def Square(num):
+    result = 0
+    result = num * num
+    return result
+
+ans = Square(2)
+print("Square of a number is : ", ans)
+
+
+# Question - 4
+
+def Cube(num):
+    result = 0
+    result = num * num * num
+    return result
+
+ans = Cube(3)
+print("Cube of a number is : ",ans)
+
+
+# Question - 5
+
+def Divisible(num):
+    result = 0
+    if (num % 3 == 0 and num % 5 == 0):
+        result = True
+    else:
+        result = False
+    return result
+
+ans = Divisible(30)
+print("Number is divisible by 3 & 5 : ",ans)
+
+
+
+
+
