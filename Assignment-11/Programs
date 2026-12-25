@@ -1,0 +1,103 @@
+# Question - 1 : Write a program that accepts number from user and prints whether it is prime or not
+
+def checkPrime(no):
+    if no <= 1:
+        return False
+
+    for i in range(2, no):
+        if no % i == 0:
+            return False
+
+    return True
+
+
+def main():
+    no = int(input("Enter the Number : "))
+    ans = checkPrime(no)
+    print("Number is Prime : ",ans)
+
+if __name__ == "__main__":
+    main()
+
+
+# Question - 2 : Write a program that accepts a number and print the number of digits in it
+
+def checkDigits(no):
+    num = str(no)
+    return len(num)
+
+def main2():
+    no = int(input("Enter the number"))
+    ans = checkDigits(no)
+    print("The Entered Number has", ans , "Digits in it")
+
+if __name__ == "__main__":
+    main2()
+
+
+# Question - 3 : Write a program which accepts Number and prints sum of it's digits
+
+def Summation(no):
+    result = 0
+    temp = str(no)
+    if(len(temp) > 1):
+        for i in range(len(temp)):
+            result = result + int(temp[i])
+        
+    else :
+        result = no
+    
+    return result
+
+def main3():
+    no = int(input("Enter the Number : "))
+    ans = Summation(no)
+    print("Sum of digits : ",ans)
+
+if __name__ == "__main__":
+    main3()
+
+
+# Question - 4 : Write a Program that accepts a number and prints it in reverse order.
+
+def reverseNumber(no):
+    res = ''
+    temp = str(no)
+    count = -1
+
+    for i in temp:
+        res = res + temp[count]
+        count = count - 1
+    
+    return int(res)
+
+
+def main4():
+    no = int(input("Enter the Number : "))
+    ans = reverseNumber(no)
+    print("Reverse Number is : ",ans)
+
+
+if __name__ == "__main__":
+    main4()
+
+
+# Question - 5 : Write a program that accepts a number and prints whether it is palindrome or not.
+
+def checkPalindrome(no):
+    count = -1
+    res = ''
+    temp = str(no)
+    for i in temp:
+        res = res + temp[count]
+        count -= 1
+    return (res == str(no))
+
+
+def main5():
+    no = int(input("Enter the Number : "))
+    ans = checkPalindrome(no)
+    print("The number is Palindrome : ",ans)
+
+if __name__ == "__main__":
+    main5()
