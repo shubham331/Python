@@ -1,0 +1,104 @@
+# Question - 1 : Write a program which accepts length and width and prints area
+
+def areaOfRectangle(len, wid):
+    ans = len * wid
+    return ans
+
+def main():
+    length = int(input("Enter the Length : "))
+    width = int(input("Enter the Width : "))
+    ans = areaOfRectangle(length, width)
+
+    print("Area of Rectangle is : ",ans)
+
+if __name__ == "__main__":
+    main()
+
+
+# Question - 2 : Write a program which accepts radius and prints area of circle
+
+def areaOfCircle(radius, PI=3.14):
+    ans = PI * radius * radius
+    return ans
+
+def main2():
+    rad = int(input("Enter the Radius : "))
+    ans = areaOfCircle(rad)
+    print("Area of Circle is : ",ans)
+
+if __name__ == "__main__":
+    main2()
+    
+
+# Question - 3 : Write a program that accepts a number and prints whether it is perfect or not
+
+def checkPerfect(no):
+    result = 0
+
+    if no <= 1:
+        return False
+
+    for i in range(1, no):
+        if no % i == 0:
+            result = result + i
+
+    return result == no
+
+
+def main3():
+    no = int(input("Enter the Number : "))
+    ans = checkPerfect(no)
+    print("The entered number is Perfect ? ",ans)
+
+
+if __name__ == "__main__":
+    main3()
+
+
+# Question - 4 : Write a program which accepts a number and prints it's binary equivalent
+
+def decimalToBinary(no):
+    result = ''
+    if no == 0:
+        return '0'
+
+    while no > 0:
+        remainder = no % 2
+        result = str(remainder) + result
+        no = no // 2
+
+    return result
+
+
+def main4():
+    no = int(input("Enter the Number : "))
+    ans = decimalToBinary(no)
+    print("The Binary conversion of a number is : ",ans)
+
+
+if __name__ == "__main__":
+    main4()
+
+
+# Question - 5 : Write a program that accpets marks and displays grade
+
+def calculateGrade(mks):
+
+    if(mks >= 75 and mks <= 100):
+        return "Distinction"
+    elif(mks >= 60 and mks < 75):
+        return "First Class"
+    elif(mks >= 50 and mks < 60):
+        return "Second Class"
+    elif(mks >= 0 and mks < 50):
+        return "Fail"
+    else:
+        return "Invalid Marks"
+
+def main5():
+    marks = int(input("Enter the marks : "))
+    ans = calculateGrade(marks)
+    print("The grade is : ",ans)
+
+if __name__ == "__main__":
+    main5()
