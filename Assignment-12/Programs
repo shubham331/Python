@@ -1,0 +1,94 @@
+# Question - 1 : Write a program which accepts a char and checks whether it is a vowel or not
+
+def checkVowel(letter):
+    vowelList = ('a', 'e', 'i', 'o', 'u')
+    if letter in vowelList:
+        return True
+    else:
+        return False
+
+def main():
+    letter = input("Enter a Character : ")
+    ans = checkVowel(letter)
+    if ans:
+        print("Entered Character is Vowel.")
+    else:
+        print("Entered Character is consonant")
+
+if __name__ == "__main__":
+    main()
+
+# Question - 2 : Write a program which accepts a number and prints it's factors
+
+def checkFactors(no):
+    factorList = list()
+
+    for i in range(1,(int(no/2)+1),1):
+        if (no % i == 0):
+            factorList.append(i)
+    
+    factorList.append(no)
+    return factorList
+
+
+def main2():
+    no = int(input("Enter the Number : "))
+    ans = checkFactors(no)
+    print("Factors of the Number are : ",ans)
+
+if __name__ == "__main__":
+    main2()
+
+
+# Question - 3 : Write a program which accepts 2 numbers and prints addition, subtraction, division, multiplication
+
+def calculations(no1, no2):
+    addition = no1 + no2
+    substraction = no1 - no2
+    multiplication = no1 * no2
+    division = no1 / no2
+    return addition, substraction, multiplication, division
+
+def main3():
+    no1 = int(input("Enter first Number : "))
+    no2 = int(input("Enter second Number : "))
+    ans = calculations(no1, no2)
+    print("Operation results are : ",ans)
+
+if __name__ == "__main__":
+    main3()
+
+
+# Question - 4 : Write a program that accepts a number and prints that many numbers starting from 1.
+
+def NumberStreak(no):
+    res = list()
+    for i in range(1,no+1):
+        res.append(i)
+    return res
+
+def main4():
+    no = int(input("Enter the number : "))
+    ans = NumberStreak(no)
+    print("Numbers till", no ,"is : ",ans)
+
+if __name__ == "__main__":
+    main4()
+
+
+# Question - 5 Write a program that accepts a number and prints that many numbers in reverse order
+
+def reverseStreak(no):
+    reverseList = list()
+
+    for i in range(no, 0, -1):
+        reverseList.append(i)
+    return reverseList
+
+def main5():
+    no = int(input("Enter the Number : "))
+    ans = reverseStreak(no)
+    print("Reverse streak from the ",no," is ",ans)
+
+if __name__ == "__main__":
+    main5()
